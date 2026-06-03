@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Mira DB Search & Replace
  * Description: Search and replace strings in the WordPress database. Handles serialized data safely. Supports multisite.
- * Version:     1.0.0
+ * Version:     1.1.0
  * License:     GPL2
  * Author:      Custom
  */
